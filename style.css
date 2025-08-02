@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  background-color: #050533;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.litle {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: yellow;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+}
+
+.highlight {
+  color: #ffdd57;
+  font-weight: bold;
+}
+
+.ii{
+  color: #00ff99;
+  font-weight: bold;
+  text-align: center;
+}
+
+.media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.poster {
+  border: 4px solid yellow;
+  width: 250px;
+  height: auto;
+}
+
+table {
+  width: 90%;
+  margin: 0 auto 20px;
+  border-collapse: collapse;
+  color: white;
+}
+
+th, td {
+  border: 1px solid yellow;
+  padding: 10px;
+}
+
+.form-question {
+  margin: 20px 0 10px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input[type="text"] {
+  width: 60%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  background-color: yellow;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  color: black;
+}
